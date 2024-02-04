@@ -1,1 +1,1 @@
-test
+Welcome to the Hellow World wiki! The wiki is still under construction, feel free to make edits!
